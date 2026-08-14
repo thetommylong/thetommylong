@@ -22,5 +22,5 @@
   <h4>=== Contact ===</h4>
   <div><b>Signal</b>: <span><a href="https://signal.me/#eu/RXRV0wmoGegeeo-U-gYEiNSlPSY0o03PdAmqjl---rqboKHd_a1JgbqKlD4pnzan">here</a></span></div>
   <div><b>Discord</b>: <span>thetommylong</span></div>
-  <div><b>Email</b>: <span>github@thetommylong.is-a.dev</span></div>
+  <div><b>Email</b>: <span>github [at] thetommylong [dot] is-a [dot] dev</span></div>
 </div>
