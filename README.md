@@ -29,7 +29,7 @@
   <h4>=== Fun Facts ===</h4>
   <p>
     🌱 My entire skill set is 100% self-taught.<br>
-    ⚡ Favorite debugging tool: Android Accessibility Suite (specifically TalkBack)<br>
+    ⚡ Favorite debugging tool: Android Accessibility Suite<br>
     🎯 Current mission: Trying to make my life easier.
   </p>
 
